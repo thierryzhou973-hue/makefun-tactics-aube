@@ -47,5 +47,5 @@ if(sel&&u&&u.team&&dist(sel,u)<=sel.rg&&!sel.acted){hit(sel,u);sel.acted=true;se
 if(u&&!u.team){sel=u;draw();return}
 if(sel&&!sel.moved&&reachable(sel)[i+','+j]!=null){sel.x=i;sel.y=j;sel.moved=true;draw()}};
 addEventListener('keydown',e=>{if(e.code=='Space'){e.preventDefault();endTurn()}if(e.key=='r'||e.key=='R')location.reload()});
-draw();sel=units[1];draw();log('🏹 Archer sélectionné : jaune = déplacement (contourne 🌲), rouge = portée');
+draw();sel=units[1];draw();log('🏹 Archer sélectionné : jaune = déplacement (contourne 🌲), rouge = portée. Élimine les 4 ennemis du château 🏰 !');
 </script></body></html>
